@@ -30,7 +30,7 @@ app.include_router(router_v1)
 async def health():
     return {'status': 'healthy'}
 
-@app.post('/')
+@app.post('/test')
 async def home(
     image: UploadFile = File(...),
     embedder: CLIPModelEmbedder = Depends(get_embedder)
